@@ -1,0 +1,86 @@
+{
+  "item": {
+    "id": "com.andred.onlydoor",
+    "restype": "quick_app",
+    "name": "只有一道门",
+    "description": "《只有一道门》，把充满意外的闯关挑战装进你的手腕！三大世界、229个关卡场景，围绕原版地图与机关设计，体验移动平台、镜像颠倒、人物缩放、弹球与首领挑战，每一步都可能藏着惊喜。\n\n支持自定义摇杆与方向按键两种操控模式自由切换，摇杆位置、大小随心调整，找到适合自己的操作手感。针对小屏幕优化界面与渲染，力求带来更流畅、跟手的闯关体验。观察机关、抓准时机，向那道近在眼前的门发起挑战！\n游戏售价：3元 购买方式见激活界面 QQ交流群：1062431776",
+    "preview": [
+      "media/1000041416.png",
+      "media/1000041415.png",
+      "media/1000041414.png"
+    ],
+    "icon": "media/1000041422.png",
+    "cover": "media/1000041417.webp",
+    "author": [
+      {
+        "name": "Andred",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=QTTMZATRrTICjgwaxDk2f1GMvBP7shzOcRvt%2BvYbfnKXjK%2BvNaHf5zuPKolYgPo7&busi_data=eyJncm91cENvZGUiOiIxMDYyNDMxNzc2IiwidG9rZW4iOiJ4QlZSaFdQdmZiWm1CQ0JCeGt6M3lERlFpdFZZUUxHSmxCblcyOWFTTTVDNkFiYk5kQmU0eVdJQ1dZdEc0THpmIiwidWluIjoiMzk0Njg4MjYyMCJ9&data=En0ALEIgVItqhJ7xIco2cICM5pOz_F39zyY0lEOCrUfbSDvnqQmhtCESgm-fTBQAftWV6lXDaZr4NAK1kuvEfnUJ9BnpsXq-ZSQyfy2sAJg&svctype=5&tempid=h5_group_info",
+      "icon": "chat"
+    },
+    {
+      "title": "游戏对应购买网站",
+      "url": "https://www.nsof.top/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/RedmiWatch5_6_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/RedmiWatch5_6_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/RedmiWatch5_6_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band10_11_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band10_11_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band9Pro_10Pro_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band10_11_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band10_11_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band9_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band9Pro_10Pro_1.0.0_MechanismFix106.rpk",
+      "versionCode": 40
+    }
+  },
+  "ext": {}
+}
